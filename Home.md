@@ -11,10 +11,15 @@
 
 ## Cons
 * Generally not that powerful, feature bare.
-* Close to the code.
 * Wikis for different projects would be need to be isolated from any 'general' and internal documentation.
+* Close to the code.
 
 ## Worth Consideration
-It's "Close to the code": This could be a good or a bad thing. I think it really depends on what we want to achieve. If we just want to document the code, this is ideal, but if we want a higher level knowledge base that we can use for things like onboarding new engineers, discussing and documenting design, and documenting how we write code in general rather than for one particular project, then close to the code is a con. Historically, not everyone on our project teams has been on Github.
+It's "Close to the code": This could be a good or a bad thing. It's great for the express purpose of documenting the code, but it becomes a limiter when considering other goals, such as:
+* Onboarding new engineers.
+* Documenting how we like to write code in general, rather than on a particular project,
+* Documentation and discussion of project aspects that live outside the code, such as design and PM.
+
+Also worth noting is that according to my understanding of how we deliver, anything we write here becomes part of the deliverable.
 
 
